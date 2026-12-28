@@ -1,0 +1,587 @@
+Blender 4.0.2
+Read blend: "/home/hatch/workspace/clawhunt-23885-rig/parametric_character_rig.blend"
+Fra:1 Mem:31.12M (Peak 32.21M) | Time:00:00.48 | Syncing Character_Mesh
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.56 | Syncing Character_Rig
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.56 | Syncing Rig_Parameters
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.56 | Syncing Ground
+Fra:1 Mem:34.81M (Peak 35.01M) | Time:00:00.56 | Syncing Backdrop
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.56 | Syncing KeyLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.56 | Syncing FillLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.56 | Syncing RimLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.56 | Syncing Camera
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.59 | Rendering 1 / 16 samples
+Fra:1 Mem:32.11M (Peak 35.01M) | Time:00:06.38 | Rendering 16 / 16 samples
+Saved: '/home/hatch/workspace/clawhunt-23885-rig/screenshots/01_wave_pose.png'
+Time: 00:06.82 (Saving: 00:00.21)
+
+Fra:1 Mem:31.36M (Peak 31.36M) | Time:00:00.03 | Syncing Character_Mesh
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.03 | Syncing Character_Rig
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.03 | Syncing Rig_Parameters
+Fra:1 Mem:34.81M (Peak 35.01M) | Time:00:00.03 | Syncing Ground
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing Backdrop
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing KeyLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing FillLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing RimLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:1 Mem:32.11M (Peak 35.01M) | Time:00:05.53 | Rendering 16 / 16 samples
+Saved: '/home/hatch/workspace/clawhunt-23885-rig/screenshots/02_t_pose.png'
+Time: 00:05.91 (Saving: 00:00.14)
+
+Fra:1 Mem:31.36M (Peak 31.36M) | Time:00:00.03 | Syncing Character_Mesh
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.03 | Syncing Character_Rig
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.03 | Syncing Rig_Parameters
+Fra:1 Mem:34.81M (Peak 35.01M) | Time:00:00.03 | Syncing Ground
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing Backdrop
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing KeyLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing FillLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing RimLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.04 | Rendering 1 / 16 samples
+Fra:1 Mem:32.11M (Peak 35.01M) | Time:00:05.80 | Rendering 16 / 16 samples
+Saved: '/home/hatch/workspace/clawhunt-23885-rig/screenshots/03_hero_muscle.png'
+Time: 00:06.23 (Saving: 00:00.19)
+
+Fra:1 Mem:31.36M (Peak 31.36M) | Time:00:00.05 | Syncing Character_Mesh
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.05 | Syncing Character_Rig
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.05 | Syncing Rig_Parameters
+Fra:1 Mem:34.81M (Peak 35.01M) | Time:00:00.05 | Syncing Ground
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.05 | Syncing Backdrop
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.05 | Syncing KeyLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.05 | Syncing FillLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.05 | Syncing RimLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.05 | Syncing Camera
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:1 Mem:32.11M (Peak 35.01M) | Time:00:05.65 | Rendering 16 / 16 samples
+Saved: '/home/hatch/workspace/clawhunt-23885-rig/screenshots/04_squat.png'
+Time: 00:06.08 (Saving: 00:00.13)
+
+Fra:1 Mem:31.36M (Peak 31.36M) | Time:00:00.05 | Syncing Character_Mesh
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.05 | Syncing Character_Rig
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.05 | Syncing Rig_Parameters
+Fra:1 Mem:34.81M (Peak 35.01M) | Time:00:00.05 | Syncing Ground
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.05 | Syncing Backdrop
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.05 | Syncing KeyLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.05 | Syncing FillLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.05 | Syncing RimLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.05 | Syncing Camera
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:1 Mem:32.11M (Peak 35.01M) | Time:00:05.66 | Rendering 16 / 16 samples
+Saved: '/home/hatch/workspace/clawhunt-23885-rig/screenshots/05_ik_demo.png'
+Time: 00:06.05 (Saving: 00:00.16)
+
+Fra:1 Mem:31.36M (Peak 31.36M) | Time:00:00.02 | Syncing Character_Mesh
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.03 | Syncing Character_Rig
+Fra:1 Mem:34.80M (Peak 35.01M) | Time:00:00.03 | Syncing Rig_Parameters
+Fra:1 Mem:34.81M (Peak 35.01M) | Time:00:00.03 | Syncing Ground
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing Backdrop
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing KeyLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing FillLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing RimLight
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:34.82M (Peak 35.01M) | Time:00:00.04 | Rendering 1 / 16 samples
+Fra:1 Mem:32.11M (Peak 35.01M) | Time:00:05.80 | Rendering 16 / 16 samples
+Saved: '/home/hatch/workspace/clawhunt-23885-rig/screenshots/06_face_closeup.png'
+Time: 00:06.25 (Saving: 00:00.14)
+
+Fra:1 Mem:31.34M (Peak 31.34M) | Time:00:00.02 | Syncing Character_Mesh
+Fra:1 Mem:34.79M (Peak 34.99M) | Time:00:00.03 | Syncing Character_Rig
+Fra:1 Mem:34.79M (Peak 34.99M) | Time:00:00.03 | Syncing Rig_Parameters
+Fra:1 Mem:34.79M (Peak 34.99M) | Time:00:00.03 | Syncing Ground
+Fra:1 Mem:34.80M (Peak 34.99M) | Time:00:00.03 | Syncing Backdrop
+Fra:1 Mem:34.81M (Peak 34.99M) | Time:00:00.03 | Syncing KeyLight
+Fra:1 Mem:34.81M (Peak 34.99M) | Time:00:00.03 | Syncing FillLight
+Fra:1 Mem:34.81M (Peak 34.99M) | Time:00:00.03 | Syncing RimLight
+Fra:1 Mem:34.81M (Peak 34.99M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:34.81M (Peak 34.99M) | Time:00:00.04 | Rendering 1 / 16 samples
+Fra:1 Mem:32.10M (Peak 34.99M) | Time:00:05.82 | Rendering 16 / 16 samples
+Saved: '/home/hatch/workspace/clawhunt-23885-rig/screenshots/07_tall_bighead.png'
+Time: 00:06.24 (Saving: 00:00.13)
+
+Fra:1 Mem:31.34M (Peak 31.34M) | Time:00:00.03 | Syncing Character_Mesh
+Fra:1 Mem:34.79M (Peak 34.99M) | Time:00:00.03 | Syncing Character_Rig
+Fra:1 Mem:34.79M (Peak 34.99M) | Time:00:00.03 | Syncing Rig_Parameters
+Fra:1 Mem:34.79M (Peak 34.99M) | Time:00:00.03 | Syncing Ground
+Fra:1 Mem:34.80M (Peak 34.99M) | Time:00:00.03 | Syncing Backdrop
+Fra:1 Mem:34.81M (Peak 34.99M) | Time:00:00.03 | Syncing KeyLight
+Fra:1 Mem:34.81M (Peak 34.99M) | Time:00:00.03 | Syncing FillLight
+Fra:1 Mem:34.81M (Peak 34.99M) | Time:00:00.03 | Syncing RimLight
+Fra:1 Mem:34.81M (Peak 34.99M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:34.81M (Peak 34.99M) | Time:00:00.04 | Rendering 1 / 16 samples
+Fra:1 Mem:32.10M (Peak 34.99M) | Time:00:05.34 | Rendering 16 / 16 samples
+Saved: '/home/hatch/workspace/clawhunt-23885-rig/screenshots/08_short_slim.png'
+Time: 00:05.71 (Saving: 00:00.14)
+
+Fra:1 Mem:29.94M (Peak 41.08M) | Time:00:00.02 | Syncing Character_Mesh
+Fra:1 Mem:33.38M (Peak 41.08M) | Time:00:00.03 | Syncing Character_Rig
+Fra:1 Mem:33.38M (Peak 41.08M) | Time:00:00.03 | Syncing Rig_Parameters
+Fra:1 Mem:33.39M (Peak 41.08M) | Time:00:00.03 | Syncing Ground
+Fra:1 Mem:33.40M (Peak 41.08M) | Time:00:00.03 | Syncing Backdrop
+Fra:1 Mem:33.40M (Peak 41.08M) | Time:00:00.03 | Syncing KeyLight
+Fra:1 Mem:33.40M (Peak 41.08M) | Time:00:00.03 | Syncing FillLight
+Fra:1 Mem:33.40M (Peak 41.08M) | Time:00:00.03 | Syncing RimLight
+Fra:1 Mem:33.40M (Peak 41.08M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:33.40M (Peak 41.08M) | Time:00:00.04 | Rendering 1 / 16 samples
+Fra:1 Mem:30.69M (Peak 41.08M) | Time:00:04.79 | Rendering 16 / 16 samples
+Append frame 1
+Time: 00:05.01 (Saving: 00:00.02)
+
+Fra:2 Mem:29.97M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Mesh
+Fra:2 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Rig
+Fra:2 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:2 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:2 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:2 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:2 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:2 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing RimLight
+Fra:2 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Camera
+Fra:2 Mem:33.40M (Peak 41.08M) | Time:00:00.02 | Rendering 1 / 16 samples
+Fra:2 Mem:30.69M (Peak 41.08M) | Time:00:02.59 | Rendering 16 / 16 samples
+Append frame 2
+Time: 00:02.86 (Saving: 00:00.07)
+
+Fra:3 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:3 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:3 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:3 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:3 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:3 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:3 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:3 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:3 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:3 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:3 Mem:30.69M (Peak 41.08M) | Time:00:02.40 | Rendering 16 / 16 samples
+Append frame 3
+Time: 00:02.61 (Saving: 00:00.07)
+
+Fra:4 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:4 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:4 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:4 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:4 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:4 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:4 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:4 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:4 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:4 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:4 Mem:30.69M (Peak 41.08M) | Time:00:02.41 | Rendering 16 / 16 samples
+Append frame 4
+Time: 00:02.63 (Saving: 00:00.02)
+
+Fra:5 Mem:29.97M (Peak 41.08M) | Time:00:00.06 | Syncing Character_Mesh
+Fra:5 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Character_Rig
+Fra:5 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Rig_Parameters
+Fra:5 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Ground
+Fra:5 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Backdrop
+Fra:5 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing KeyLight
+Fra:5 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing FillLight
+Fra:5 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing RimLight
+Fra:5 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Camera
+Fra:5 Mem:33.40M (Peak 41.08M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:5 Mem:30.69M (Peak 41.08M) | Time:00:02.38 | Rendering 16 / 16 samples
+Append frame 5
+Time: 00:02.67 (Saving: 00:00.07)
+
+Fra:6 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:6 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:6 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:6 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:6 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:6 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:6 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:6 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:6 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:6 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:6 Mem:30.69M (Peak 41.08M) | Time:00:02.38 | Rendering 16 / 16 samples
+Append frame 6
+Time: 00:02.59 (Saving: 00:00.07)
+
+Fra:7 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:7 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Rig
+Fra:7 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:7 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:7 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:7 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:7 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:7 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing RimLight
+Fra:7 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Camera
+Fra:7 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:7 Mem:30.69M (Peak 41.08M) | Time:00:02.33 | Rendering 16 / 16 samples
+Append frame 7
+Time: 00:02.59 (Saving: 00:00.07)
+
+Fra:8 Mem:29.97M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Mesh
+Fra:8 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Rig
+Fra:8 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:8 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:8 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:8 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:8 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:8 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing RimLight
+Fra:8 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Camera
+Fra:8 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:8 Mem:30.69M (Peak 41.08M) | Time:00:02.31 | Rendering 16 / 16 samples
+Append frame 8
+Time: 00:02.53 (Saving: 00:00.02)
+
+Fra:9 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:9 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:9 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:9 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:9 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:9 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:9 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:9 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:9 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:9 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:9 Mem:30.69M (Peak 41.08M) | Time:00:02.38 | Rendering 16 / 16 samples
+Append frame 9
+Time: 00:02.59 (Saving: 00:00.02)
+
+Fra:10 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:10 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:10 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:10 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:10 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:10 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:10 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:10 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:10 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:10 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:10 Mem:30.69M (Peak 41.08M) | Time:00:02.56 | Rendering 16 / 16 samples
+Append frame 10
+Time: 00:02.76 (Saving: 00:00.07)
+
+Fra:11 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:11 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:11 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:11 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:11 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:11 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:11 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:11 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:11 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:11 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:11 Mem:30.69M (Peak 41.08M) | Time:00:02.40 | Rendering 16 / 16 samples
+Append frame 11
+Time: 00:02.60 (Saving: 00:00.07)
+
+Fra:12 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:12 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:12 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:12 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:12 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:12 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:12 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:12 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:12 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:12 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:12 Mem:30.69M (Peak 41.08M) | Time:00:02.21 | Rendering 16 / 16 samples
+Append frame 12
+Time: 00:02.42 (Saving: 00:00.02)
+
+Fra:13 Mem:29.97M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Mesh
+Fra:13 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Rig
+Fra:13 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:13 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:13 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:13 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:13 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:13 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing RimLight
+Fra:13 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Camera
+Fra:13 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:13 Mem:30.69M (Peak 41.08M) | Time:00:02.39 | Rendering 16 / 16 samples
+Append frame 13
+Time: 00:02.61 (Saving: 00:00.02)
+
+Fra:14 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:14 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Rig
+Fra:14 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:14 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:14 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:14 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:14 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:14 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing RimLight
+Fra:14 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Camera
+Fra:14 Mem:33.40M (Peak 41.08M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:14 Mem:30.69M (Peak 41.08M) | Time:00:02.56 | Rendering 16 / 16 samples
+Append frame 14
+Time: 00:02.78 (Saving: 00:00.02)
+
+Fra:15 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:15 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:15 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:15 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:15 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:15 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:15 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:15 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:15 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:15 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:15 Mem:30.69M (Peak 41.08M) | Time:00:02.49 | Rendering 16 / 16 samples
+Append frame 15
+Time: 00:02.71 (Saving: 00:00.02)
+
+Fra:16 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:16 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:16 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:16 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:16 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:16 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:16 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:16 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:16 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:16 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:16 Mem:30.69M (Peak 41.08M) | Time:00:02.36 | Rendering 16 / 16 samples
+Append frame 16
+Time: 00:02.57 (Saving: 00:00.07)
+
+Fra:17 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:17 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:17 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:17 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:17 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:17 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:17 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:17 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:17 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:17 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:17 Mem:30.69M (Peak 41.08M) | Time:00:02.39 | Rendering 16 / 16 samples
+Append frame 17
+Time: 00:02.61 (Saving: 00:00.02)
+
+Fra:18 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:18 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:18 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:18 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:18 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:18 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:18 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:18 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:18 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:18 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:18 Mem:30.69M (Peak 41.08M) | Time:00:02.38 | Rendering 16 / 16 samples
+Append frame 18
+Time: 00:02.62 (Saving: 00:00.03)
+
+Fra:19 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:19 Mem:33.40M (Peak 41.08M) | Time:00:00.04 | Syncing Character_Rig
+Fra:19 Mem:33.40M (Peak 41.08M) | Time:00:00.04 | Syncing Rig_Parameters
+Fra:19 Mem:33.40M (Peak 41.08M) | Time:00:00.04 | Syncing Ground
+Fra:19 Mem:33.40M (Peak 41.08M) | Time:00:00.04 | Syncing Backdrop
+Fra:19 Mem:33.40M (Peak 41.08M) | Time:00:00.04 | Syncing KeyLight
+Fra:19 Mem:33.40M (Peak 41.08M) | Time:00:00.04 | Syncing FillLight
+Fra:19 Mem:33.40M (Peak 41.08M) | Time:00:00.04 | Syncing RimLight
+Fra:19 Mem:33.40M (Peak 41.08M) | Time:00:00.04 | Syncing Camera
+Fra:19 Mem:33.40M (Peak 41.08M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:19 Mem:30.69M (Peak 41.08M) | Time:00:02.46 | Rendering 16 / 16 samples
+Append frame 19
+Time: 00:02.66 (Saving: 00:00.02)
+
+Fra:20 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:20 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:20 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:20 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:20 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:20 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:20 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:20 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing RimLight
+Fra:20 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Camera
+Fra:20 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:20 Mem:30.69M (Peak 41.08M) | Time:00:02.20 | Rendering 16 / 16 samples
+Append frame 20
+Time: 00:02.40 (Saving: 00:00.02)
+
+Fra:21 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:21 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:21 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:21 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:21 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:21 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:21 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:21 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:21 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:21 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:21 Mem:30.69M (Peak 41.08M) | Time:00:02.39 | Rendering 16 / 16 samples
+Append frame 21
+Time: 00:02.60 (Saving: 00:00.02)
+
+Fra:22 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:22 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Character_Rig
+Fra:22 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Rig_Parameters
+Fra:22 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Ground
+Fra:22 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Backdrop
+Fra:22 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing KeyLight
+Fra:22 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing FillLight
+Fra:22 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing RimLight
+Fra:22 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Camera
+Fra:22 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:22 Mem:30.69M (Peak 41.08M) | Time:00:02.48 | Rendering 16 / 16 samples
+Append frame 22
+Time: 00:02.69 (Saving: 00:00.02)
+
+Fra:23 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:23 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Rig
+Fra:23 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:23 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:23 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:23 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:23 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:23 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing RimLight
+Fra:23 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Camera
+Fra:23 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:23 Mem:30.69M (Peak 41.08M) | Time:00:02.47 | Rendering 16 / 16 samples
+Append frame 23
+Time: 00:02.71 (Saving: 00:00.02)
+
+Fra:24 Mem:29.97M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Mesh
+Fra:24 Mem:33.40M (Peak 41.08M) | Time:00:00.05 | Syncing Character_Rig
+Fra:24 Mem:33.40M (Peak 41.08M) | Time:00:00.05 | Syncing Rig_Parameters
+Fra:24 Mem:33.40M (Peak 41.08M) | Time:00:00.05 | Syncing Ground
+Fra:24 Mem:33.40M (Peak 41.08M) | Time:00:00.05 | Syncing Backdrop
+Fra:24 Mem:33.40M (Peak 41.08M) | Time:00:00.05 | Syncing KeyLight
+Fra:24 Mem:33.40M (Peak 41.08M) | Time:00:00.05 | Syncing FillLight
+Fra:24 Mem:33.40M (Peak 41.08M) | Time:00:00.05 | Syncing RimLight
+Fra:24 Mem:33.40M (Peak 41.08M) | Time:00:00.05 | Syncing Camera
+Fra:24 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:24 Mem:30.69M (Peak 41.08M) | Time:00:02.46 | Rendering 16 / 16 samples
+Append frame 24
+Time: 00:02.69 (Saving: 00:00.02)
+
+Fra:25 Mem:29.97M (Peak 41.08M) | Time:00:00.06 | Syncing Character_Mesh
+Fra:25 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Character_Rig
+Fra:25 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Rig_Parameters
+Fra:25 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Ground
+Fra:25 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Backdrop
+Fra:25 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing KeyLight
+Fra:25 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing FillLight
+Fra:25 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing RimLight
+Fra:25 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Syncing Camera
+Fra:25 Mem:33.40M (Peak 41.08M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:25 Mem:30.69M (Peak 41.08M) | Time:00:02.28 | Rendering 16 / 16 samples
+Append frame 25
+Time: 00:02.55 (Saving: 00:00.07)
+
+Fra:26 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:26 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:26 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:26 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:26 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:26 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:26 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:26 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:26 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:26 Mem:33.40M (Peak 41.08M) | Time:00:00.02 | Rendering 1 / 16 samples
+Fra:26 Mem:30.69M (Peak 41.08M) | Time:00:02.39 | Rendering 16 / 16 samples
+Append frame 26
+Time: 00:02.62 (Saving: 00:00.02)
+
+Fra:27 Mem:29.97M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Mesh
+Fra:27 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Rig
+Fra:27 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:27 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:27 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:27 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:27 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:27 Mem:33.40M (Peak 41.08M) | Time:00:00.02 | Syncing RimLight
+Fra:27 Mem:33.40M (Peak 41.08M) | Time:00:00.02 | Syncing Camera
+Fra:27 Mem:33.40M (Peak 41.08M) | Time:00:00.02 | Rendering 1 / 16 samples
+Fra:27 Mem:30.69M (Peak 41.08M) | Time:00:02.48 | Rendering 16 / 16 samples
+Append frame 27
+Time: 00:02.71 (Saving: 00:00.03)
+
+Fra:28 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:28 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:28 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:28 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:28 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:28 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:28 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:28 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:28 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:28 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:28 Mem:30.69M (Peak 41.08M) | Time:00:02.77 | Rendering 16 / 16 samples
+Append frame 28
+Time: 00:02.99 (Saving: 00:00.02)
+
+Fra:29 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:29 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Rig
+Fra:29 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:29 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:29 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:29 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:29 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:29 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing RimLight
+Fra:29 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Camera
+Fra:29 Mem:33.40M (Peak 41.08M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:29 Mem:30.69M (Peak 41.08M) | Time:00:02.48 | Rendering 16 / 16 samples
+Append frame 29
+Time: 00:02.68 (Saving: 00:00.02)
+
+Fra:30 Mem:29.97M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Mesh
+Fra:30 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Rig
+Fra:30 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:30 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:30 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:30 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:30 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:30 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing RimLight
+Fra:30 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Camera
+Fra:30 Mem:33.40M (Peak 41.08M) | Time:00:00.02 | Rendering 1 / 16 samples
+Fra:30 Mem:30.69M (Peak 41.08M) | Time:00:02.50 | Rendering 16 / 16 samples
+Append frame 30
+Time: 00:02.77 (Saving: 00:00.07)
+
+Fra:31 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:31 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:31 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:31 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:31 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:31 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:31 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:31 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:31 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:31 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:31 Mem:30.69M (Peak 41.08M) | Time:00:02.51 | Rendering 16 / 16 samples
+Append frame 31
+Time: 00:02.72 (Saving: 00:00.02)
+
+Fra:32 Mem:29.97M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Mesh
+Fra:32 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Character_Rig
+Fra:32 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Rig_Parameters
+Fra:32 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Ground
+Fra:32 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Backdrop
+Fra:32 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing KeyLight
+Fra:32 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing FillLight
+Fra:32 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing RimLight
+Fra:32 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Syncing Camera
+Fra:32 Mem:33.40M (Peak 41.08M) | Time:00:00.02 | Rendering 1 / 16 samples
+Fra:32 Mem:30.69M (Peak 41.08M) | Time:00:02.68 | Rendering 16 / 16 samples
+Append frame 32
+Time: 00:02.90 (Saving: 00:00.02)
+
+Fra:33 Mem:29.97M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Mesh
+Fra:33 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Character_Rig
+Fra:33 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Rig_Parameters
+Fra:33 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Ground
+Fra:33 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Backdrop
+Fra:33 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing KeyLight
+Fra:33 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing FillLight
+Fra:33 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing RimLight
+Fra:33 Mem:33.40M (Peak 41.08M) | Time:00:00.00 | Syncing Camera
+Fra:33 Mem:33.40M (Peak 41.08M) | Time:00:00.01 | Rendering 1 / 16 samples
+Fra:33 Mem:30.69M (Peak 41.08M) | Time:00:02.59 | Rendering 16 / 16 samples
+Append frame 33
+Time: 00:02.81 (Saving: 00:00.02)
+
+RENDERED 01_wave_pose
+RENDERED 02_t_pose
+RENDERED 03_hero_muscle
+RENDERED 04_squat
+RENDERED 05_ik_demo
+RENDERED face
+RENDERED 07_tall_bighead
+RENDERED 08_short_slim
+RENDERED walk mp4
+
+Blender quit

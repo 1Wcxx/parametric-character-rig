@@ -1,0 +1,185 @@
+{
+  "blender_version": "4.0.2",
+  "checks": {
+    "bone_count>=70": {
+      "pass": true,
+      "detail": "71"
+    },
+    "bone:root": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:hips": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:spine": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:chest": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:neck": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:head": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:jaw": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:brow.L": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:eyelid.R": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:cheek.L": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:ik_hand.L": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:pole_elbow.R": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:ik_foot.L": {
+      "pass": true,
+      "detail": ""
+    },
+    "bone:pole_knee.R": {
+      "pass": true,
+      "detail": ""
+    },
+    "finger_bones_30": {
+      "pass": true,
+      "detail": "30"
+    },
+    "mesh_verts>5000": {
+      "pass": true,
+      "detail": "27070"
+    },
+    "vertex_groups>=40": {
+      "pass": true,
+      "detail": "58"
+    },
+    "armature_modifier_unapplied": {
+      "pass": true,
+      "detail": "[('Armature', 'ARMATURE')]"
+    },
+    "shape_keys": {
+      "pass": true,
+      "detail": "['Basis', 'Muscle_Girth', 'Slim']"
+    },
+    "pose_actions>=6": {
+      "pass": true,
+      "detail": "['ANIM_Walk_Cycle', 'ANIM_Walk_Cycle_Params', 'POSE_Facial_Expression', 'POSE_Facial_Expression_Params', 'POSE_Hero_Muscle', 'POSE_Hero_Muscle_Params', 'POSE_IK_Demo', 'POSE_IK_Demo_Params', 'POSE_Squat', 'POSE_Squat_Params', 'POSE_T_Pose', 'POSE_T_Pose_Params', 'POSE_Wave_Smile', 'POSE_Wave_Smile_Params']"
+    },
+    "walk_animation": {
+      "pass": true,
+      "detail": ""
+    },
+    "ik_constraints_4_pole_stretch": {
+      "pass": true,
+      "detail": "[('forearm.L', 'IK_Arm_L', 2, True, True), ('forearm.R', 'IK_Arm_R', 2, True, True), ('shin.L', 'IK_Leg_L', 2, True, True), ('shin.R', 'IK_Leg_R', 2, True, True)]"
+    },
+    "custom_props>=13": {
+      "pass": true,
+      "detail": "['Height_Scale', 'Head_Ratio', 'Muscle_Girth', 'Arm_Length', 'Leg_Length', 'Shoulder_Width', 'IK_FK_Arm_L', 'IK_FK_Arm_R', 'IK_FK_Leg_L', 'IK_FK_Leg_R', 'IK_Stretch', 'Finger_Curl_L', 'Finger_Curl_R', 'Jaw_Open', 'Blink']"
+    },
+    "drivers_on_armature>=40": {
+      "pass": true,
+      "detail": "71"
+    },
+    "ik_blend_moves_hand": {
+      "pass": true,
+      "detail": "(0.655, -0.01, 0.96) -> (0.705, -0.31, 1.36)"
+    },
+    "height_driver": {
+      "pass": true,
+      "detail": "(1.2000000476837158, 1.2000000476837158, 1.2000000476837158)"
+    },
+    "head_ratio_driver": {
+      "pass": true,
+      "detail": "(1.399999976158142, 1.399999976158142, 1.399999976158142)"
+    },
+    "muscle_shapekey_driver": {
+      "pass": true,
+      "detail": "1.0"
+    },
+    "slim_shapekey_driver": {
+      "pass": true,
+      "detail": "1.0"
+    },
+    "finger_curl_driver": {
+      "pass": true,
+      "detail": "0.8999999761581421"
+    },
+    "jaw_driver": {
+      "pass": true,
+      "detail": "0.3799999952316284"
+    },
+    "walk_keyframes_move": {
+      "pass": true,
+      "detail": "0.000 vs 0.559"
+    }
+  },
+  "bone_count": 71,
+  "actions": [
+    "ANIM_Walk_Cycle",
+    "ANIM_Walk_Cycle_Params",
+    "POSE_Facial_Expression",
+    "POSE_Facial_Expression_Params",
+    "POSE_Hero_Muscle",
+    "POSE_Hero_Muscle_Params",
+    "POSE_IK_Demo",
+    "POSE_IK_Demo_Params",
+    "POSE_Squat",
+    "POSE_Squat_Params",
+    "POSE_T_Pose",
+    "POSE_T_Pose_Params",
+    "POSE_Wave_Smile",
+    "POSE_Wave_Smile_Params"
+  ],
+  "ik_constraints": [
+    [
+      "forearm.L",
+      "IK_Arm_L",
+      2,
+      true,
+      true
+    ],
+    [
+      "forearm.R",
+      "IK_Arm_R",
+      2,
+      true,
+      true
+    ],
+    [
+      "shin.L",
+      "IK_Leg_L",
+      2,
+      true,
+      true
+    ],
+    [
+      "shin.R",
+      "IK_Leg_R",
+      2,
+      true,
+      true
+    ]
+  ],
+  "all_pass": true
+}

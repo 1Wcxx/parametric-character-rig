@@ -1,0 +1,8 @@
+Blender 4.0.2
+Info: Total files 0 | Changed 0 | Failed 0
+Info: No new files have been packed
+Info: Saved "parametric_character_rig.blend"
+SAVED /home/hatch/workspace/clawhunt-23885-rig/parametric_character_rig.blend
+BONES 71 VERTS 27070 GROUPS 58 ACTIONS ['ANIM_Walk_Cycle', 'ANIM_Walk_Cycle_Params', 'POSE_Facial_Expression', 'POSE_Facial_Expression_Params', 'POSE_Hero_Muscle', 'POSE_Hero_Muscle_Params', 'POSE_IK_Demo', 'POSE_IK_Demo_Params', 'POSE_Squat', 'POSE_Squat_Params', 'POSE_T_Pose', 'POSE_T_Pose_Params', 'POSE_Wave_Smile', 'POSE_Wave_Smile_Params']
+
+Blender quit

@@ -1,0 +1,39 @@
+$ blender -b parametric_character_rig.blend -noaudio --python-exit-code 1 --python scripts/validate_rig.py
+PASS bone_count>=70 71
+PASS bone:root 
+PASS bone:hips 
+PASS bone:spine 
+PASS bone:chest 
+PASS bone:neck 
+PASS bone:head 
+PASS bone:jaw 
+PASS bone:brow.L 
+PASS bone:eyelid.R 
+PASS bone:cheek.L 
+PASS bone:ik_hand.L 
+PASS bone:pole_elbow.R 
+PASS bone:ik_foot.L 
+PASS bone:pole_knee.R 
+PASS finger_bones_30 30
+PASS mesh_verts>5000 27070
+PASS vertex_groups>=40 58
+PASS armature_modifier_unapplied [('Armature', 'ARMATURE')]
+PASS shape_keys ['Basis', 'Muscle_Girth', 'Slim']
+PASS pose_actions>=6 ['ANIM_Walk_Cycle', 'ANIM_Walk_Cycle_Params', 'POSE_Facial_Expression', 'POSE_Facial_Expression_Params', 'POSE_Hero_Muscle', 'POSE_Hero_Muscle_Params', 'POSE_IK_Demo', 'POSE_IK_Demo_Params', 'POSE_Squat', 'POSE_Squat_Params', 'POSE_T_Pose', 'POSE_T_Pose_Params', 'POSE_Wave_Smile', 'POSE_Wave_Smile_Params']
+PASS walk_animation 
+PASS ik_constraints_4_pole_stretch [('forearm.L', 'IK_Arm_L', 2, True, True), ('forearm.R', 'IK_Arm_R', 2, True, True), ('shin.L', 'IK_Leg_L', 2, True, True), ('shin.R', 'IK_Leg_R', 2, True, True)]
+PASS custom_props>=13 ['Height_Scale', 'Head_Ratio', 'Muscle_Girth', 'Arm_Length', 'Leg_Length', 'Shoulder_Width', 'IK_FK_Arm_L', 'IK_FK_Arm_R', 'IK_FK_Leg_L', 'IK_FK_Leg_R', 'IK_Stretch', 'Finger_Curl_L', 'Finger_Curl_R', 'Jaw_Open', 'Blink']
+PASS drivers_on_armature>=40 71
+PASS ik_blend_moves_hand (0.655, -0.01, 0.96) -> (0.705, -0.31, 1.36)
+PASS height_driver (1.2000000476837158, 1.2000000476837158, 1.2000000476837158)
+PASS head_ratio_driver (1.399999976158142, 1.399999976158142, 1.399999976158142)
+PASS muscle_shapekey_driver 1.0
+PASS slim_shapekey_driver 1.0
+PASS finger_curl_driver 0.8999999761581421
+PASS jaw_driver 0.3799999952316284
+PASS walk_keyframes_move 0.000 vs 0.559
+ALL_PASS True checks 33
+Blender 4.0.2
+Read blend: "/home/hatch/workspace/clawhunt-23885-rig/parametric_character_rig.blend"
+
+Blender quit
